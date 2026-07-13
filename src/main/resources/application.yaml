@@ -16,6 +16,12 @@ spring:
         format_sql: true        # Las muestra bien formateadas
     database-platform: org.hibernate.dialect.PostgreSQLDialect
 
+    spring:
+      jpa:
+        open-in-view: false   # Agrega esta línea
+        hibernate:
+          ddl-auto: validate
+
   flyway:
     enabled: true
     locations: classpath:db/migration   # Carpeta donde vivirán los scripts SQL
